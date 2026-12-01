@@ -1,0 +1,9 @@
+radarsimpy/
+__pycache__/
+.pytest_cache/
+*.lic
+*.stl
+*.npy
+*.csv
+multiview_out/
+zind_data.json
